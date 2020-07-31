@@ -8,7 +8,8 @@ The Reflect messaging extension has the following components:
 * Reflect polls scheduled for the next morning can sometimes post ~30 min later than scheduled.  This is a result of Teams putting the Reflect bot to sleep after an extended period of inactivity in the chat.
 
 
-##Troubleshooting ##
+##Troubleshooting
+
 ** General template issues **
 There are certain issues that can arise that are common to many of the app templates. Please check [here](https://github.com/OfficeDev/microsoft-teams-stickers-app/wiki/Troubleshooting) for reference to these.
 
