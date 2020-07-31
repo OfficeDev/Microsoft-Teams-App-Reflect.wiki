@@ -1,6 +1,6 @@
 # Microsoft Reflect messaging extension for Teams overview
 
-We thrive when we are working and learning in environments that support our emotional wellbeing. These are environments in which we feel heard, valued, safe, and included.
+We thrive when we are working and learning in environments that support our emotional well-being. These are environments in which we feel heard, valued, safe, and included.
 
 Group leaders (e.g., meeting leaders, managers, teachers) struggle to collect information about the emotional state of each of their group members, yet this information is helpful for understanding how to support their groups’ engagement, productivity, collaboration, wellbeing, and intra-group relationships.
 
