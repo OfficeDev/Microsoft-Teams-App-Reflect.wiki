@@ -11,6 +11,7 @@ The Reflect messaging extension has the following components:
 ## Troubleshooting ##
 
 **General template issues**
+
 There are certain issues that can arise that are common to many of the app templates. Please check [here](https://github.com/OfficeDev/microsoft-teams-stickers-app/wiki/Troubleshooting) for reference to these.
 
  
