@@ -24,7 +24,7 @@ Register Azure AD application in your tenant’s directory for the messaging ext
     2. Supported account types: Select "Account in this organizational directory only."
     3. Leave the "Redirect URI" field blank.
 
-[INSERT IMAGE HERE]()
+![Register an application](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/1-Register%20an%20application.png)
 
 3. Click on the "Register" button
 
@@ -32,11 +32,11 @@ Register Azure AD application in your tenant’s directory for the messaging ext
     1. Application (client) ID
     2. Directory (tenant) ID
 
-[INSERT IMAGE HERE]()
+![App overview page](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/2-App%20overview%20page.png)
 
 5. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret, and choose when the secret will expire. Click "Add".
 
-[INSERT IMAGE HERE]()
+![Certificates and secrets section](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/3-Certificates%20and%20secrets.png)
 
 6. Once the client secret is created, copy its Value; we will need it later.
 
@@ -52,8 +52,7 @@ We recommend that you copy these values into a text file, using an application l
 
 1. Click on the "Deploy to Azure" button below.
 
-[INSERT IMAGE HERE]()
-https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-company-communicator-app%2Fmaster%2FDeployment%2Fazuredeploy.json
+[![Deploy to Azure](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/4-Deploy%20to%20Azure%20button.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-company-communicator-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
 
 2. When prompted, log in to your Azure subscription.
 
@@ -110,7 +109,7 @@ https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.github
 5. Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
     * Make sure that the 3 files are the top level of the ZIP package, with no nested folders. 
 
-[INSERT IMAGE HERE]()
+![Zip file listed in directory](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/5-Zip%20file%20in%20directory.png)
 
 ### Step 4: Run the apps in Microsoft Teams
 
