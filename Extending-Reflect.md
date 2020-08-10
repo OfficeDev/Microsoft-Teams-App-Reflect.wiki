@@ -10,6 +10,8 @@ Interested in extending the functionality of the Reflect messaging extension?  H
 ## Label scheduled Reflect polls
 - Add a label to scheduled Reflect polls to indicate that they were posted as part of a scheduled check-in 
 
+## Notifications of responses (or non-responses)
+- Provide a notification to the author of the Reflect poll when someone responds to the poll or notify if no one has responded.
 
 ## **Wiki Table of Contents** ##
 [Home](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/wiki)
