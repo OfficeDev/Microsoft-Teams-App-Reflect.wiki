@@ -157,7 +157,7 @@ Updating the manifest file:
 
 
 
-### Step 7: Making Reflect 
+### Step 7: Making Reflect a "pinned" app for all tenant users
 The steps above result in Reflect being _available_ to users in your tenant but they will still need to manually install it themselves if they want to use it in their Teams chats.  To ensure that Reflect is **installed and visible** for all your users, use the Microsoft Teams Admin Center to manage the app setup policy for Reflect so that it appears as a "pinned" app in Teams for all your users.  
 
 Details on managing app setup policies in Teams can be found here: https://docs.microsoft.com/en-us/MicrosoftTeams/teams-app-setup-policies
