@@ -50,15 +50,15 @@ We recommend that you copy these values into a text file, using an application l
 
 1. Sign into the portal, select + Create a resource, and then type “Template”.
 
-[INSERT IMAGE]
+![Create template resource](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/6-create%20template%20resource.png)
 
 2. Select option “Template deployment (deploy using custom templates)” and then create.
 
-[INSERT IMAGE]
+![Custom templates](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/7-custom%20templates.png)
 
 3. Click on “Build your own template” in the editor.
 
-[INSERT IMAGE]
+![Build your own template](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/8-build%20your%20own%20template.png)
 
 4. From the Git-repo: go to the deployment folder and copy the text in the .json file and paste it in the editor in Azure.
 5. Click on “Save”.
@@ -78,8 +78,9 @@ Let’s create an app registration which can be used as bot:
 6. Now we have bot id and bot secret which can be used later.
 7. After creating bot please click on **“Channels”** and add teams as channel.
 
-[INSERT IMAGE]
-[INSERT IMAGE]
+![Channels](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/9-channels.png)
+
+![Configure Microsoft Teams](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/10-configure%20ms%20teams.png)
 
 8. Provide the URL: “[https://github.com/OfficeDev/Microsoft-Teams-App-Reflect.git](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect.git)”.
 9. Select target folder and click on clone.
@@ -95,7 +96,7 @@ MicrosoftAppPassword: **key available inside the manage bot id** _(this is avail
 InstrumentationKey: **Application Insights Instrumentation key** _(this is available in bot service)_.
 StorageAccountConnectionString: Go to resource group created on the right, for the resources created.
 
-[INSERT IMAGE]
+![Resource group](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/11-resource%20group.png)
 
 
 Click the storage account link similar resource in your resource group and on the left panel select access key. Copy the connection string there (key 1). Use that connection string here.
