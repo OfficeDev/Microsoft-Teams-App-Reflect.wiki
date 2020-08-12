@@ -22,7 +22,7 @@ Register Azure AD application in your tenant’s directory for the messaging ext
     2. Supported account types: Select "Account in this organizational directory only."
     3. Leave the "Redirect URI" field blank.
 
-![Register an application](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/1-Register%20an%20application.png)
+![Register an application](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/1-Register%20an%20application.png)
 
 3. Click on the "Register" button
 
@@ -30,11 +30,11 @@ Register Azure AD application in your tenant’s directory for the messaging ext
     1. Application (client) ID
     2. Directory (tenant) ID
 
-![App overview page](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/2-App%20overview%20page.png)
+![App overview page](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/2-App%20overview%20page.png)
 
 5. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret, and choose when the secret will expire. Click "Add".
 
-![Certificates and secrets section](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/3-Certificates%20and%20secrets.png)
+![Certificates and secrets section](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/3-Certificates%20and%20secrets.png)
 
 6. Once the client secret is created, copy its Value; we will need it later.
 
@@ -50,15 +50,15 @@ We recommend that you copy these values into a text file, using an application l
 
 1. Sign into the portal, select + Create a resource, and then type “Template”.
 
-![Create template resource](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/6-create%20template%20resource.png)
+![Create template resource](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/6-create%20template%20resource.png)
 
 2. Select option “Template deployment (deploy using custom templates)” and then create.
 
-![Custom templates](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/7-custom%20templates.png)
+![Custom templates](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/7-custom%20templates.png)
 
 3. Click on “Build your own template” in the editor.
 
-![Build your own template](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/8-build%20your%20own%20template.png)
+![Build your own template](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/8-build%20your%20own%20template.png)
 
 4. From the Git-repo: go to the deployment folder and copy the text in the .json file and paste it in the editor in Azure.
 5. Click on “Save”.
@@ -78,9 +78,9 @@ Let’s create an app registration which can be used as bot:
 6. Now we have bot id and bot secret which can be used later.
 7. After creating bot please click on **“Channels”** and add teams as channel.
 
-![Channels](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/9-channels.png)
+![Channels](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/9-channels.png)
 
-![Configure Microsoft Teams](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/10-configure%20ms%20teams.png)
+![Configure Microsoft Teams](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/10-configure%20ms%20teams.png)
 
 8. Provide the URL: “[https://github.com/OfficeDev/Microsoft-Teams-App-Reflect.git](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect.git)”.
 9. Select target folder and click on clone.
@@ -96,7 +96,7 @@ MicrosoftAppPassword: **key available inside the manage bot id** _(this is avail
 InstrumentationKey: **Application Insights Instrumentation key** _(this is available in bot service)_.
 StorageAccountConnectionString: Go to resource group created on the right, for the resources created.
 
-![Resource group](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/11-resource%20group.png)
+![Resource group](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/11-resource%20group.png)
 
 
 Click the storage account link similar resource in your resource group and on the left panel select access key. Copy the connection string there (key 1). Use that connection string here.
@@ -145,7 +145,7 @@ Updating the manifest file:
 5. Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
     * Make sure that the 3 files are the top level of the ZIP package, with no nested folders. 
 
-![Zip file listed in directory](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/5-Zip%20file%20in%20directory.png)
+![Zip file listed in directory](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/5-Zip%20file%20in%20directory.png)
 
 ### Step 6: Run the apps in Microsoft Teams
 
