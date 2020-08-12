@@ -1,4 +1,4 @@
-![Reflect Architecture Diagram](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/Reflect%20Architecture.png)
+![Reflect Architecture Diagram](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/Reflect%20Architecture.png)
 
 The Reflect messaging extension has the following components:
 
