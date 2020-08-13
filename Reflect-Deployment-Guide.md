@@ -48,7 +48,7 @@ We recommend that you copy these values into a text file, using an application l
 
 ### Step 2: Deploy a new app template
 
-1. Sign into the portal, select + Create a resource, and then type “Template”.
+1. Sign into the Azure Portal, select + Create a resource, and then type “Template”.
 
 ![Create template resource](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/6-create%20template%20resource.png)
 
