@@ -82,9 +82,23 @@ Let’s create an app registration which can be used as bot:
 
 ![Configure Microsoft Teams](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/10-configure%20ms%20teams.png)
 
-8. Provide the URL: “[https://github.com/OfficeDev/Microsoft-Teams-App-Reflect.git](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect.git)”.
-9. Select target folder and click on clone.
-10. From the solution explorer tab search for appsettings.json file and provide the values.
+### Step 4: Clone the Reflect GitHub repo to your local machine
+
+1. Open Visual Studio 2019 and select Team Explorer from the View menu.
+
+![Team Explorer in Visual Studio 2019](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/12-VS-team-explorer.png)
+
+2. In the Team Explorer window select Manage Connections (appears as a green icon in the top menu bar)
+
+![Manage Connections](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/13-VS-manage-connections.png)
+
+3. Select Clone and enter the URL for the Reflect GitHub repo (https://github.com/OfficeDev/Microsoft-Teams-App-Reflect.git) as the repo to be cloned and choose the location where you want the local repo to be saved.
+
+![Clone Reflect GitHub repo locally](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/14-VS-clone-github-repo.png)
+
+4. Select Clone.
+
+5. From the Solution Explorer tab search for appsettings.json file and provide the values.
 
 Editing appsettings.json file
 
@@ -109,7 +123,7 @@ Below values can be used in your appsettings. So, please use these below mention
 Don’t worry about UsersEndPoint 😊
 
 
-### Step 4: Manually deploy to Azure
+### Step 5: Manually deploy to Azure
 
 1. Once this appsettings file is updated. In the solution explorer, double click on the project “Reflection.sln”. If not found, it is available under the source folder.
 2. Right click on the Reflection.sln and select publish.
@@ -128,7 +142,7 @@ Updating the manifest file:
 - Replace the bot id with variable in manifest and provide new GUID in the id. This is mentioned again in the next steps.
 
 
-### Step 5: Create the Teams app packages
+### Step 6: Create the Teams app packages
 
 1. Make sure you have cloned the app repository locally.
 
@@ -147,7 +161,7 @@ Updating the manifest file:
 
 ![Zip file listed in directory](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/5-Zip%20file%20in%20directory.png)
 
-### Step 6: Run the apps in Microsoft Teams
+### Step 7: Run the apps in Microsoft Teams
 
 1. If your tenant has sideloading apps enabled, you can install your app to a team by following the instructions below.
     * Upload package to a team using the Apps tab: https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#upload-your-package-into-a-team-using-the-apps-tab
@@ -157,7 +171,7 @@ Updating the manifest file:
 
 
 
-### Step 7: Making Reflect a "pinned" app for all tenant users
+### Step 8: Making Reflect a "pinned" app for all tenant users
 The steps above result in Reflect being _available_ to users in your tenant but they will still need to manually install it themselves if they want to use it in their Teams chats.  To ensure that Reflect is **installed and visible** for all your users, use the Microsoft Teams Admin Center to manage the app setup policy for Reflect so that it appears as a "pinned" app in Teams for all your users.  
 
 Details on managing app setup policies in Teams can be found here: https://docs.microsoft.com/en-us/MicrosoftTeams/teams-app-setup-policies
