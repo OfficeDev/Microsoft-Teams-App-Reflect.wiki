@@ -16,7 +16,7 @@ Group leaders can check-in with their team members about how they are feeling in
 - Includes a list of suggested check-in questions and offers the ability to create custom questions for checking in with colleagues
 - Check-ins can be set so responses are public, private to sender, or fully anonymous  
 - Runs on an organization's own Azure service
-- Professional development resources for educators available at: https://aka.ms/check-in and https://aka.ms/remote-wellbeing
+- Professional development resources for educators available at: https://aka.ms/checking-in-with-students and https://aka.ms/remote-wellbeing
 
 
 ## Getting started ##
