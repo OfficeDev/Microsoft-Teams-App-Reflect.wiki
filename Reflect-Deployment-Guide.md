@@ -45,8 +45,18 @@ At this point you have 3 unique values:
 
 We recommend that you copy these values into a text file, using an application like Notepad. We will need these values later.
 
+### Step 2: Create an app registration
 
-### Step 2: Deploy a new app template
+Let's create an app registration for the bot.  This step will generate an Application ID and an App Secret that we will use in the next step when building the template.  
+1. Go to Azure portal home and search for “app registrations”.
+2. Select “new registration” and provide a name and create.
+3. Now go to app registrations and select the created app.
+4. On the left panel, click on “certificate & secrets”.
+5. Click on new secret and provide a name and select a plan for it (Save this id and secret separately in notepad).
+6. Now we have bot id and bot secret which can be used later.
+
+
+### Step 3: Deploy a new app template
 
 1. Sign into the Azure Portal, select + Create a resource, and then type “Template”.
 
@@ -67,22 +77,28 @@ We recommend that you copy these values into a text file, using an application l
 8. Let the deployment run and it will create all necessary resources under the specified resource group.
 
 
-### Step 3: Create an app registration
+### Step 4: Add the bot to the Teams Channel
 
-Let’s create an app registration which can be used as bot:
-1. Go to Azure portal home and search for “app registrations”.
-2. Select “new registration” and provide a name and create.
-3. Now go to app registrations and select the created app.
-4. On the left panel, click on “certificate & secrets”.
-5. Click on new secret and provide a name and select a plan for it (Save this id and secret separately in notepad).
-6. Now we have bot id and bot secret which can be used later.
-7. After creating bot please click on **“Channels”** and add teams as channel.
+1. Go to the resource group you just created. On the right we see the resources that are being created.
+
+2. In the Resource groups screen click on the Web App Bot resource listed in the section labeled "Essentials"
+
+![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/4.1%20-%20in%20Resource%20Groups%20select%20Web%20App%20Bot%20resource.png)
+
+3. After clicking on the Web App Bot in the Resource Groups screen, you'll be taken to an overview of the Web App Bot. From here click on Channels in the Bot Management section.
+
+![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/4.1a%20-%20Click%20on%20Channels%20in%20the%20Bot%20Management%20section.png)
+
+4. From the **“Channels”** screen, click on Teams to add teams as channel for the Reflect bot.
 
 ![Channels](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/9-channels.png)
 
+5. In the Configure Microsoft Teams window select the option labeled "Microsoft Teams Commercial" and click Save
+
 ![Configure Microsoft Teams](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/10-configure%20ms%20teams.png)
 
-### Step 4: Clone the Reflect GitHub repo to your local machine
+
+### Step 5: Clone the Reflect GitHub repo to your local machine
 
 1. Open Visual Studio 2019 and select Team Explorer from the View menu.
 
@@ -123,7 +139,7 @@ Below values can be used in your appsettings. So, please use these below mention
 Don’t worry about UsersEndPoint 😊
 
 
-### Step 5: Manually deploy to Azure
+### Step 6: Manually deploy to Azure
 
 1. Once this appsettings file is updated. In the solution explorer, double click on the project “Reflection.sln”. If not found, it is available under the source folder.
 2. Right click on the Reflection.sln and select publish.
@@ -142,7 +158,7 @@ Updating the manifest file:
 - Replace the bot id with variable in manifest and provide new GUID in the id. This is mentioned again in the next steps.
 
 
-### Step 6: Create the Teams app packages
+### Step 7: Create the Teams app packages
 
 1. Make sure you have cloned the app repository locally.
 
@@ -161,7 +177,7 @@ Updating the manifest file:
 
 ![Zip file listed in directory](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/5-Zip%20file%20in%20directory.png)
 
-### Step 7: Run the apps in Microsoft Teams
+### Step 8: Run the apps in Microsoft Teams
 
 1. If your tenant has sideloading apps enabled, you can install your app to a team by following the instructions below.
     * Upload package to a team using the Apps tab: https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#upload-your-package-into-a-team-using-the-apps-tab
@@ -171,7 +187,7 @@ Updating the manifest file:
 
 
 
-### Step 8: Making Reflect a "pinned" app for all tenant users
+### Step 9: Making Reflect a "pinned" app for all tenant users
 The steps above result in Reflect being _available_ to users in your tenant but they will still need to manually install it themselves if they want to use it in their Teams chats.  To ensure that Reflect is **installed and visible** for all your users, use the Microsoft Teams Admin Center to manage the app setup policy for Reflect so that it appears as a "pinned" app in Teams for all your users.  
 
 Details on managing app setup policies in Teams can be found here: https://docs.microsoft.com/en-us/MicrosoftTeams/teams-app-setup-policies
