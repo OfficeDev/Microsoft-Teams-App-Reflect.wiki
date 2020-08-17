@@ -72,9 +72,10 @@ Let's create an app registration for the bot.  This step will generate an Applic
 
 4. From the Git-repo: go to the deployment folder and copy the text in the .json file and paste it in the editor in Azure.
 5. Click on “Save”.
-6. From the generated properties and values from the template. Edit values as needed like: Subscription, provide a new resource group name and provide the same value in **Storage Accounts_reflectdatabase_name** with no caps.
-7. If the validation was successful, then click on the “Create” button below.
-8. Let the deployment run and it will create all necessary resources under the specified resource group.
+6. From the generated properties and values from the template. Edit values as needed like: Subscription, provide a new resource group name and provide the same value in **Storage Accounts_reflectdatabase_name** with no caps. Example: "reflectapp" (no quotes).
+7. Copy and paste the Application ID and App Secret generated in Step 2 into the fields labeled Bot ID and Bot Client Secret.
+8. If the validation was successful, then click on the “Create” button below.
+9. Let the deployment run and it will create all necessary resources under the specified resource group.
 
 
 ### Step 4: Add the bot to the Teams Channel
