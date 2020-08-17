@@ -85,7 +85,7 @@ Let's create an app registration for the bot.  This step will generate an Applic
 
 ![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/4.1%20-%20in%20Resource%20Groups%20select%20Web%20App%20Bot%20resource.png)
 
-3. After clicking on the Web App Bot in the Resource Groups screen, you'll be taken to an overview of the Web App Bot. From here click on Channels in the Bot Management section.
+3. After clicking on the Web App Bot in the Resource Groups screen, you'll be taken to an overview of the Web App Bot. From here click on Channels in the left side menu.
 
 ![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/4.1a%20-%20Click%20on%20Channels%20in%20the%20Bot%20Management%20section.png)
 
