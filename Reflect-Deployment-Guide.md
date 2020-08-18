@@ -24,7 +24,7 @@ Register Azure AD application in your tenant’s directory for the messaging ext
     2. Supported account types: Select "Account in this organizational directory only."
     3. Leave the "Redirect URI" field blank.
 
-![Register an application](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/1-Register%20an%20application.png)
+![Register an application](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/1-Register%20an%20application.png width="900" height="800")
 
 3. Click on the "Register" button
 
