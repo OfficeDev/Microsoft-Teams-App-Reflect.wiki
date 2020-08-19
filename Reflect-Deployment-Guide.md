@@ -2,6 +2,7 @@
 
 To begin, you will need:
 * Admin access to the tenant where you want to deploy Reflect
+* Visual Studio 2019 Enterprise
 * Experience working in Visual Studio and familiarity with developing and deploying data solutions on Azure (ideally, experience deploying packages and apps)
 * A name for your Teams app. For example, "Reflect"
 * An Azure subscription where you can create the following kinds of resources:
