@@ -51,7 +51,10 @@ We recommend that you copy these values into a text file, using an application l
 
 Let's create an app registration for the bot.  This step will generate an Application ID and an App Secret that we will use in the next step when building the template.  
 1. Go to Azure portal home and search for “app registrations”.
-2. Select “new registration” and provide a name and create.
+2. Select “new registration” and provide a name for the app (any lowercase text string is okay) and select the appropriate option for your tenant environment (Single, Multitenant, Multitenant + Microsoft account, or Microsoft account only) and then click "Register".
+
+![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/2.2%20-%20Register%20an%20application.png)
+
 3. Now go to app registrations and select the created app.
 4. On the left panel, click on “certificate & secrets”.
 5. Click on new secret and provide a name and select a plan for it (Save this id and secret separately in notepad).
