@@ -67,16 +67,16 @@ Let's create an app registration for the bot.  This step will generate an Applic
 
 ![Create template resource](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/6-create%20template%20resource.png)
 
-2. Select option “Template deployment (deploy using custom templates)” and then create.
+2. Select option **“Template deployment (deploy using custom templates)”** and then create.
 
 ![Custom templates](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/7-custom%20templates.png)
 
-3. Click on “Build your own template” in the editor.
+3. Click on **“Build your own template”** in the editor.
 
 ![Build your own template](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/8-build%20your%20own%20template.png)
 
-4. From the Git-repo: go to the deployment folder and copy the text in the .json file and paste it in the editor in Azure.
-5. Click on “Save”.
+4. From the Git-repo: go to the deployment folder and copy the text in the .json file and paste it in the editor in Azure (replacing the default text).
+5. Click on **“Save”**.
 6. From the generated properties and values from the template. Edit values as needed like: Subscription, provide a new resource group name and provide the same value in **Storage Accounts_reflectdatabase_name** with no caps. Example: "reflectapp" (no quotes).
 7. Copy and paste the Application ID and App Secret generated in Step 2 into the fields labeled Bot ID and Bot Client Secret.
 8. If the validation was successful, then click on the “Create” button below.
@@ -91,7 +91,7 @@ Let's create an app registration for the bot.  This step will generate an Applic
 
 ![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/4.1%20-%20in%20Resource%20Groups%20select%20Web%20App%20Bot%20resource.png)
 
-3. After clicking on the Web App Bot in the Resource Groups screen, you'll be taken to an overview of the Web App Bot. From here click on Channels in the left side menu.
+3. After clicking on the **Web App Bot** in the Resource Groups screen, you'll be taken to an overview of the Web App Bot. From here click on **"Channels"** in the left side menu.
 
 ![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/4.1a%20-%20Click%20on%20Channels%20in%20the%20Bot%20Management%20section.png)
 
@@ -99,7 +99,7 @@ Let's create an app registration for the bot.  This step will generate an Applic
 
 ![Channels](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/9-channels.png)
 
-5. In the Configure Microsoft Teams window select the option labeled "Microsoft Teams Commercial" and click Save
+5. In the Configure Microsoft Teams window select the option labeled **"Microsoft Teams Commercial"** and click Save
 
 ![Configure Microsoft Teams](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/10-configure%20ms%20teams.png)
 
