@@ -165,7 +165,7 @@ Updating the manifest file:
 - Replace the bot id with variable in manifest and provide new GUID in the id. This is mentioned again in the next steps.
 
 
-### Step 7: Create the Teams app packages
+### Step 7: Creating and editing the Teams app packages using Visual Studio
 
 1. Make sure you have cloned the app repository locally.
 
