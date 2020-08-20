@@ -121,22 +121,22 @@ Let's create an app registration for the bot.  This step will generate an Applic
 
 4. Select Clone.
 
-5. From the Solution Explorer tab search for appsettings.json file and provide the values.
+5. From the Solution Explorer tab search for appsettings.json file and fill in the values for "Baseuri", "MicrosoftAppId", "MicrosoftAppPassword", ""InstrumentationKey", "StorageAccountConnectionString".
 
-Editing appsettings.json file
+![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/5.5%20-%20Editing%20the%20JSON%20file.png)
 
-Baseuri: URL in the app service (Go to resource group created, click on app service resource created). 
+Entering fields in in appsettings.json file:
 
-Similarly,
-MicrosoftAppId: Microsoft App **ID** _(this is available in bot service)_.
-MicrosoftAppPassword: **key available inside the manage bot id** _(this is available in bot service)_.
-InstrumentationKey: **Application Insights Instrumentation key** _(this is available in bot service)_.
-StorageAccountConnectionString: Go to resource group created on the right, for the resources created.
+* Baseuri: URL in the app service (Go to resource group created earlier, click on app service resource created). 
+* MicrosoftAppId: Microsoft App **ID** _(this is available in bot service)_.
+* MicrosoftAppPassword: **key available inside the manage bot id** _(this is available in bot service)_.
+* InstrumentationKey: **Application Insights Instrumentation key** _(this is available in bot service)_.
+* StorageAccountConnectionString: Go to resource group created on the right, for the resources created.
 
 ![Resource group](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/11-resource%20group.png)
 
 
-Click the storage account link similar resource in your resource group and on the left panel select access key. Copy the connection string there (key 1). Use that connection string here.
+Click the storage account link resource in your resource group and on the left panel select access key. Copy the connection string there (key 1). Use that connection string here.
 
 Below values can be used in your appsettings. So, please use these below mentioned values.
 "ReflectionPartitionKey": "ReflectionDataEntity",
