@@ -168,7 +168,7 @@ Updating the manifest file:
     * developer.privacyUrl
     * developer.termsOfUseUrl
 
-4. Change the <botId> placeholder in the botId setting to be the %botId% value. This is the same GUID that you entered in the template under "Bot Client ID".
+4. Change the placeholder text for the botId setting to be the same GUID that you entered in the template in Step 2 under "Bot ID" (also called Application ID)
 
 5. Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
     * Make sure that the 3 files are the top level of the ZIP package, with no nested folders. 
