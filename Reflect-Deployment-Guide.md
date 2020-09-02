@@ -102,6 +102,7 @@ We recommend that you copy these values into a text file, using an application l
 
 _**CAUTION: Once the ARM template deployment is complete, it's important to confirm that the setting for "Supported account types" matches what was set when you created the template.  To do this, in the Azure portal navigate to the Reflect app registration you created in Step 1 and make sure that **Supported account types** matches your organizational requirements (either Single tenant or Multitenant).**_
 
+![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/4.5%20Supported%20account%20types.png)
 
 ### Step 5: Update the Reflect manifest file for your tenant and then install it in Teams. 
 
