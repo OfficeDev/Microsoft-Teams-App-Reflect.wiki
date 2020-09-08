@@ -104,7 +104,7 @@ _**CAUTION: Once the ARM template deployment is complete, it's important to conf
 
 ![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/4.5%20Supported%20account%20types.png)
 
-### Step 5: Update the Reflect manifest file for your tenant and then install it in Teams. 
+### Step 4: Update the Reflect manifest file for your tenant and then install it in Teams. 
 
 1. Download a copy of the Manifest folder from the Reflect GitHub repo here: [https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/tree/main/Manifest](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/tree/main/Manifest)
 
@@ -121,7 +121,7 @@ _**CAUTION: Once the ARM template deployment is complete, it's important to conf
 
 ![Zip file listed in directory](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/5-Zip%20file%20in%20directory.png)
 
-### Step 6: Run the apps in Microsoft Teams
+### Step 5: Run the apps in Microsoft Teams
 
 1. If your tenant has sideloading apps enabled, you can install your app to a team by following the instructions below.
     * Upload package to a team using the Apps tab: https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#upload-your-package-into-a-team-using-the-apps-tab
@@ -131,7 +131,7 @@ _**CAUTION: Once the ARM template deployment is complete, it's important to conf
 
 
 
-### Step 7: Making Reflect a "pinned" app for all tenant users
+### Step 6: Making Reflect a "pinned" app for all tenant users
 The steps above result in Reflect being _available_ to users in your tenant but they will still need to manually install it themselves if they want to use it in their Teams chats.  To ensure that Reflect is **installed and visible** for all your users, use the Microsoft Teams Admin Center to manage the app setup policy for Reflect so that it appears as a "pinned" app in Teams for all your users.  
 
 Details on managing app setup policies in Teams can be found here: https://docs.microsoft.com/en-us/MicrosoftTeams/teams-app-setup-policies
