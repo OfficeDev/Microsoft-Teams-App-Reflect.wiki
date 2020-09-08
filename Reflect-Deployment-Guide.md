@@ -69,7 +69,7 @@ We recommend that you copy these values into a text file, using an application l
 
 ![Build your own template](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/8-build%20your%20own%20template.png)
 
-4. From the Git-repo: go to the deployment folder and copy the text in the .json file and paste it in the editor in Azure (replacing the default text).
+4. From the [GitHub repo for Reflect](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect) go to the Deployment folder and click on the file titled "ReflectARMTemplate.json".  Copy all the text in the .json file and paste it into the json editor in Azure for your new custom template. (Note: you are replacing all of the default text in the default template with the text you copied from GitHub).
 5. Click on **“Save”**.
 6. From the generated properties and values from the template, edit values as needed like: Subscription, provide a new resource group name, and web app service name. 
 7. Copy and paste the **Application ID** and **App Secret** generated in Step 1 into the fields labeled **Bot ID** and **Bot Client Secret**.
