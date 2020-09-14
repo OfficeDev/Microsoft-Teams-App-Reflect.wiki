@@ -34,6 +34,9 @@ The first step is to create an app registration for the bot.  This will generate
     1. Name: The name of your Teams app. For example, "Reflect".
     2. Supported account types: Select "Accounts in any organizational directory."
     3. Leave the "Redirect URI" field blank.
+
+(Note: If you aren't sure which tenant option to select, choose the second option in the list for a multitenant app.)
+
 ![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/2.2%20-%20Register%20an%20application.png)
 
 3. Click on the "Register" button
