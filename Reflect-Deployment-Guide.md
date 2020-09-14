@@ -79,6 +79,8 @@ We recommend that you copy these values into a text file, using an application l
 * Application ID --> Bot ID
 * App Secret --> Bot Client Secret
 
+_Note: Although, the "Custom deployment" form indicates that only the Subscription and Bot Client Secret fields are required, it is necessary to enter values for all the fields displayed in Parameters section of the "Custom deployment" form._
+
 8. If the validation was successful, then click on the “Create” button below.
 9. Let the deployment run and it will create all necessary resources under the specified resource group.
 
