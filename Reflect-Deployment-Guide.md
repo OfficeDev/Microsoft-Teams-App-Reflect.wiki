@@ -29,7 +29,7 @@ The first step is to create an app registration for the bot.  This will generate
 
 1. Log in to the Azure Portal for your subscription, and go to the “App registrations” page at https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps.
 
-2. Select "New registration” and provide a name for the app (any lowercase text string is okay) and select the appropriate option for your tenant environment (Single, Multitenant, Multitenant + Microsoft account, or Microsoft account only) and then click "Register".
+2. Select "New registration” and provide a name for the app (any lowercase text string with no spaces is okay) and select the appropriate option for your tenant environment (Single, Multitenant, Multitenant + Microsoft account, or Microsoft account only) and then click "Register".
 
     1. Name: The name of your Teams app. For example, "Reflect".
     2. Supported account types: Select "Accounts in any organizational directory."
