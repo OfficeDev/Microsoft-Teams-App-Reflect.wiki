@@ -115,6 +115,8 @@ _**CAUTION: Once the ARM template deployment is complete, it's important to conf
 
 2. Use a text editor or VS Code to open the Reflect manifest file (filename: manifest.json) and replace the **id** field on line 5 with any unique GUID.  (Note: you can generate a new GUID for this field using any online GUID generator (e.g. [https://www.guidgenerator.com/](https://www.guidgenerator.com/)).  Also replace the **botId** field on lines 31 and 41 with the **Application ID** that we saved in Step 1.
 
+Note: When entering values for "id" on line 5 and "botId" on lines 31 and 41
+
 3. Change the placeholder fields in the manifest to values appropriate for your organization.
     * developer.name ([What's this?](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#developer))
     * developer.websiteUrl
