@@ -81,6 +81,8 @@ We recommend that you copy these values into a text file, using an application l
 
 _Note: Although, the "Custom deployment" form indicates that only the Subscription and Bot Client Secret fields are required, it is necessary to enter values for all the fields displayed in Parameters section of the "Custom deployment" form._
 
+![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/2.7%20Custom%20deployment%20fields.png)
+
 8. If the validation was successful, then click on the “Create” button below.
 9. Let the deployment run and it will create all necessary resources under the specified resource group.
 
