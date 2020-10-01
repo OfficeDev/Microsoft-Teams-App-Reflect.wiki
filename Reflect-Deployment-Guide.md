@@ -116,8 +116,7 @@ _**CAUTION: Once the ARM template deployment is complete, it's important to conf
 1. Download a copy of the Manifest folder from the Reflect GitHub repo here: [https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/tree/main/Manifest](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/tree/main/Manifest)
 
 2. Use a text editor or VS Code to open the Reflect manifest file (filename: manifest.json) and replace the **id** field on line 5 with any unique GUID.  (Note: you can generate a new GUID for this field using any online GUID generator (e.g. [https://www.guidgenerator.com/](https://www.guidgenerator.com/)).  Also replace the **botId** field on lines 31 and 41 with the **Application ID** that we saved in Step 1.  
-
-_Note: Be sure to remove the braces (i.e. curly brackets) when pasting in the GUID value in line 5 and also for the botId field in lines 31 and 41.  The GUID value between the quotes should only contain numbers, letters, and dashes._
+* Note: Be sure to remove the braces (i.e. curly brackets) when pasting in the GUID value in line 5 and also for the botId field in lines 31 and 41.  The GUID value between the quotes should only contain numbers, letters, and dashes.
 
 
 3. Change the placeholder fields in the manifest to values appropriate for your organization.
