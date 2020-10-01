@@ -81,7 +81,7 @@ We recommend that you copy these values into a text file, using an application l
 
 _Notes:_
 * _Although, the "Custom deployment" form indicates that only the Subscription and Bot Client Secret fields are required, it is necessary to enter values for all the fields displayed in Parameters section of the "Custom deployment" form._
-* _Unlike in the example image below, Azure does not allow spaces in the Web App Service field. 
+* _Unlike in the example image below, Azure does not allow spaces in the Web App Service field._ 
 
 ![](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/2.7%20Custom%20deployment%20fields.png)
 
