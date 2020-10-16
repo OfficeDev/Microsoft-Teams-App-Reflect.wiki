@@ -23,7 +23,7 @@ To begin, you will need:
 1. Update the Reflect manifest file and install the Reflect application to Teams.  
 
 
-### **Step 1: Register Azure AD applications**
+### **Step 1: Register Azure AD application**
 
 The first step is to create an app registration for the bot.  This will generate an Application ID and an App Secret that we will use later when building the template.  Follow the steps below to register an Azure AD application in your tenant’s directory for the messaging extension.
 
