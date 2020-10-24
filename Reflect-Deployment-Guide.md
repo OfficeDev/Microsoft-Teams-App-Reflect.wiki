@@ -17,6 +17,8 @@ To begin, you will need:
 ### **Video walk-through of the deployment process available here:** 
 [https://youtu.be/qawolLEf0Ts](https://youtu.be/qawolLEf0Ts)
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qawolLEf0Ts" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 
 ### **Summary of steps to deploy Reflect:**
 1. Create a new Azure AD application.
