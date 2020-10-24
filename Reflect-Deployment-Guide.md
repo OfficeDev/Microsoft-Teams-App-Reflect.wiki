@@ -14,8 +14,8 @@ To begin, you will need:
   * [Application Insights](https://docs.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)
 * A copy of the [Reflect app GitHub repo](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect)
 
-### **Video walk-through of the deployment process available here:** [https://youtu.be/qawolLEf0Ts](https://youtu.be/qawolLEf0Ts)
-
+### **Video walk-through of the deployment process available here:** 
+[https://youtu.be/qawolLEf0Ts](https://youtu.be/qawolLEf0Ts)
 
 
 ### **Summary of steps to deploy Reflect:**
