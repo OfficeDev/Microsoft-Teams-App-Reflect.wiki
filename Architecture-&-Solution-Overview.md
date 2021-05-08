@@ -1,3 +1,12 @@
+### UPDATE: ###
+*May 7, 2021*
+### Reflect is now part of Microsoft Teams for Education! Learn more at https://aka.ms/reflect ###
+
+As promised earlier this year, Reflect is now available to all Teams for Education customers. It is ready to use today as soon as it is added to your class team.   As a new fully-hosted, production-level solution, Reflect will be simple to enable for your organization and easier for your tenant users to access in Teams. Reflect has also benefitted greatly from your feedback. Reflect now offers localization and additional reporting features in Insights. 
+
+-----------------
+
+
 ![Reflect Architecture Diagram](https://github.com/OfficeDev/Microsoft-Teams-App-Reflect/blob/main/images/Reflect%20Architecture.png)
 
 The Reflect messaging extension has the following components:
