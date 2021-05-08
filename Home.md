@@ -1,5 +1,12 @@
 # Microsoft Reflect messaging extension for Teams overview
 
+### UPDATE: ###
+*May 7, 2021*
+### Reflect is now part of Microsoft Teams for Education! Learn more at https://aka.ms/reflect ###
+
+As promised earlier this year, Reflect is now available to all Teams for Education customers. It is ready to use today as soon as it is added to your class team.   As a new fully-hosted, production-level solution, Reflect will be simple to enable for your organization and easier for your tenant users to access in Teams. Reflect has also benefitted greatly from your feedback. Reflect now offers localization and additional reporting features in Insights. 
+
+--------------
 We thrive when we are working and learning in environments that support our emotional well-being. These are environments in which we feel heard, valued, safe, and included.
 
 Group leaders (e.g., meeting leaders, managers, teachers) struggle to collect information about the emotional state of each of their group members, yet this information is helpful for understanding how to support their groups’ engagement, productivity, collaboration, well-being, and intra-group relationships.
